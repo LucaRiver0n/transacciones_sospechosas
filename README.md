@@ -256,5 +256,5 @@ Observando el gráfico de líneas del dashboard podemos ver dos picos importante
 
 ## Alcance del análisis
 
-Los datos son ficticios. Las reglas permiten identificar operaciones que valen la pena revisar, pero una alerta no confirma un fraude. Los resultados presentados corresponden al informe y al dashboard; no se volvieron a calcular sin los archivos de datos originales.
+Los datos son ficticios. Las reglas permiten identificar operaciones que valen la pena revisar, pero una alerta no confirma un fraude. Los resultados presentados corresponden al informe y al dashboard.
 
