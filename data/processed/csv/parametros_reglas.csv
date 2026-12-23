@@ -1,0 +1,9 @@
+﻿regla;umbral;descripcion
+R1 Monto alto – Compra POS;> 1500 USD;Compras presenciales de monto elevado
+R1 Monto alto – Compra online;> 1500 USD;Compras web/app de monto elevado
+R1 Monto alto – Retiro cajero;> 800 USD;Retiros de efectivo elevados
+R1 Monto alto – Transferencia;> 3000 USD;Transferencias elevadas
+R1 Monto alto – Pago de servicios;> 1000 USD;Pagos de servicios elevados
+R2 Horario inusual;Entre 00:00 y 05:59;Operaciones en madrugada (se excluyen Pago de servicios programados)
+R3 Velocidad (ráfaga);5 o más operaciones del mismo cliente en 10 minutos;Muchos intentos en poco tiempo (testeo de tarjeta)
+R4 Ubicación imposible;Operación en otro país a menos de 4 h de una operación en Uruguay;Posible clonación o uso indebido de credenciales

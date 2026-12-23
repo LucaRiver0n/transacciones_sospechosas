@@ -1,0 +1,61 @@
+﻿id_comercio;nombre_comercio;categoria;ciudad;pais
+M001;Supermercado Oriental 1;Supermercado;Montevideo;Uruguay
+M002;Supermercado Plus 2;Supermercado;Paysandú;Uruguay
+M003;Supermercado Express 3;Supermercado;Tacuarembó;Uruguay
+M004;Supermercado Express 4;Supermercado;Colonia;Uruguay
+M005;Supermercado Norte 5;Supermercado;Montevideo;Uruguay
+M006;Supermercado Sur 6;Supermercado;Tacuarembó;Uruguay
+M007;Restaurante Central 7;Restaurante;Canelones;Uruguay
+M008;Restaurante Express 8;Restaurante;Tacuarembó;Uruguay
+M009;Restaurante Central 9;Restaurante;Montevideo;Uruguay
+M010;Restaurante Norte 10;Restaurante;Maldonado;Uruguay
+M011;Restaurante Oriental 11;Restaurante;Paysandú;Uruguay
+M012;Restaurante Central 12;Restaurante;Salto;Uruguay
+M013;Combustible Central 13;Combustible;Rivera;Uruguay
+M014;Combustible Plus 14;Combustible;Salto;Uruguay
+M015;Combustible Oriental 15;Combustible;Rivera;Uruguay
+M016;Combustible Express 16;Combustible;Tacuarembó;Uruguay
+M017;Combustible Sur 17;Combustible;Rivera;Uruguay
+M018;Combustible Sur 18;Combustible;Montevideo;Uruguay
+M019;Farmacia Plus 19;Farmacia;Canelones;Uruguay
+M020;Farmacia Oriental 20;Farmacia;Salto;Uruguay
+M021;Farmacia del Sol 21;Farmacia;Salto;Uruguay
+M022;Farmacia Sur 22;Farmacia;Canelones;Uruguay
+M023;Farmacia Norte 23;Farmacia;Salto;Uruguay
+M024;Farmacia Norte 24;Farmacia;Canelones;Uruguay
+M025;Indumentaria Norte 25;Indumentaria;Montevideo;Uruguay
+M026;Indumentaria Express 26;Indumentaria;Tacuarembó;Uruguay
+M027;Indumentaria del Sol 27;Indumentaria;Tacuarembó;Uruguay
+M028;Indumentaria Sur 28;Indumentaria;Montevideo;Uruguay
+M029;Indumentaria Norte 29;Indumentaria;Paysandú;Uruguay
+M030;Indumentaria del Sol 30;Indumentaria;Paysandú;Uruguay
+M031;Electrónica del Sol 31;Electrónica;Tacuarembó;Uruguay
+M032;Electrónica Central 32;Electrónica;Salto;Uruguay
+M033;Electrónica Sur 33;Electrónica;Salto;Uruguay
+M034;Electrónica Express 34;Electrónica;Canelones;Uruguay
+M035;Electrónica Plus 35;Electrónica;Salto;Uruguay
+M036;Joyería del Sol 36;Joyería;Maldonado;Uruguay
+M037;Joyería Sur 37;Joyería;Maldonado;Uruguay
+M038;Joyería Central 38;Joyería;Montevideo;Uruguay
+M039;Joyería Norte 39;Joyería;Paysandú;Uruguay
+M040;Joyería Plus 40;Joyería;Paysandú;Uruguay
+M041;Viajes y aerolíneas Express 41;Viajes y aerolíneas;Canelones;Uruguay
+M042;Viajes y aerolíneas Express 42;Viajes y aerolíneas;Paysandú;Uruguay
+M043;Viajes y aerolíneas del Sol 43;Viajes y aerolíneas;Rivera;Uruguay
+M044;Viajes y aerolíneas Sur 44;Viajes y aerolíneas;Tacuarembó;Uruguay
+M045;Viajes y aerolíneas Express 45;Viajes y aerolíneas;Canelones;Uruguay
+M046;Juegos online Plus 46;Juegos online;Montevideo;Uruguay
+M047;Juegos online Express 47;Juegos online;Colonia;Uruguay
+M048;Juegos online Plus 48;Juegos online;Paysandú;Uruguay
+M049;Juegos online Central 49;Juegos online;Canelones;Uruguay
+M050;Juegos online Norte 50;Juegos online;Montevideo;Uruguay
+M051;Criptoactivos Oriental 51;Criptoactivos;Paysandú;Uruguay
+M052;Criptoactivos Plus 52;Criptoactivos;Montevideo;Uruguay
+M053;Criptoactivos Oriental 53;Criptoactivos;Maldonado;Uruguay
+M054;Criptoactivos Express 54;Criptoactivos;Tacuarembó;Uruguay
+M055;Criptoactivos Sur 55;Criptoactivos;Maldonado;Uruguay
+M056;Servicios digitales Plus 56;Servicios digitales;Rivera;Uruguay
+M057;Servicios digitales del Sol 57;Servicios digitales;Tacuarembó;Uruguay
+M058;Servicios digitales Central 58;Servicios digitales;Tacuarembó;Uruguay
+M059;Servicios digitales Sur 59;Servicios digitales;Rivera;Uruguay
+M060;Servicios digitales Sur 60;Servicios digitales;Colonia;Uruguay
