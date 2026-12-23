@@ -2,6 +2,10 @@
 
 Análisis de los últimos 30 días (03/11/2026 al 02/12/2026).
 
+<p align="center">
+  <img src="banner.jpg" width="100%" alt="Transacciones financieras">
+</p>
+
 Autor: Luca Riveron, Analista de datos Junior.
 
 Herramientas utilizadas: Excel (Power Query), PostgreSQL, Power BI.
